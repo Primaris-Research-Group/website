@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Primaris Research Group</title>
+<meta name="description" content="Primaris Research Group: physicians and engineers building open-source AI agents for professional work, testing them on live systems, and publishing what they can and cannot do yet. Home of PROCURATOR.">
+<link rel="canonical" href="https://www.primaris-research.org/">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.primaris-research.org/">
+<meta property="og:title" content="Primaris Research Group">
+<meta property="og:description" content="AI that does real work, with people in charge. Open-source agents, studies registered before any rated run, results published either way.">
+<meta property="og:image" content="https://www.primaris-research.org/assets/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/montserrat-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:500;font-display:swap;src:url("assets/fonts/montserrat-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/montserrat-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:700;font-display:swap;src:url("assets/fonts/montserrat-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Geist Mono";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/geist-mono-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Geist Mono";font-style:normal;font-weight:500;font-display:swap;src:url("assets/fonts/geist-mono-latin-500-normal.woff2") format("woff2")}
+html{scroll-behavior:smooth}
+body{margin:0;background:#F5F6F9;-webkit-font-smoothing:antialiased}
+a{color:#156A97}a:hover{color:#0E4F72}
+a:focus-visible{outline:3px solid #3BB8EE;outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:#0A0C12;color:#FFFFFF;padding:10px 14px;border-radius:8px;z-index:10;font-family:Montserrat,system-ui,sans-serif;font-weight:600;text-decoration:none}
+.skip:focus{left:8px}
+@media (max-width:560px){
+  #products article{padding:28px 22px !important}
+  #products dl div{flex-direction:column;gap:2px !important}
+  #products dl dt{flex:none !important}
+  #contact > div{padding:28px 22px !important}
+  section h2{font-size:28px !important;flex:1 1 auto !important}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div style="font-family: Montserrat, 'Helvetica Neue', Arial, system-ui, sans-serif; color: #0A0C12; background: #F5F6F9; min-height: 100vh">
+
+<header style="background: #FFFFFF; border-bottom: 1px solid #E4E7EE">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px">
+<a href="#main" aria-label="Primaris Research Group, home" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #0A0C12">
+<svg width="36" height="36" viewBox="7.0 6.5 498.8 499.5" aria-hidden="true"><path fill="#0A0C12" fill-rule="evenodd" d="M290.5 169.8L222.0 169.8L177.5 214.5L178.0 419.8L214.5 419.2L214.8 339.0L290.2 339.0L335.0 294.2L335.0 214.5ZM238.5 206.2L274.2 206.2L298.0 229.8L298.0 278.5L275.0 302.0L214.2 301.2L214.2 230.2ZM325.2 93.2L187.8 92.8L95.5 184.5L95.0 437.5L131.0 473.8L132.2 201.2L203.2 129.8L308.8 129.5L380.0 200.8L379.8 312.8L310.0 382.8L238.2 383.0L238.5 419.8L325.2 419.5L416.8 327.8L416.8 184.5ZM154.8 14.8L15.0 154.2L15.5 358.0L71.5 413.2L71.8 362.8L52.2 343.0L52.2 169.8L170.5 51.8L342.2 52.0L460.0 169.5L460.0 342.8L342.2 460.0L170.2 460.2L156.0 447.0L156.0 497.2L357.5 497.5L497.0 358.2L497.0 153.5L357.5 14.8Z"></path></svg>
+<span style="display: flex; flex-direction: column; line-height: 1.1"><span style="font-weight: 700; font-size: 17px; letter-spacing: 0.14em">PRIMARIS</span><span style="font-family: 'Geist Mono', monospace; font-size: 10.5px; letter-spacing: 0.16em; color: #5A6378">RESEARCH GROUP</span></span>
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 6px 22px; flex: 1 1 auto; justify-content: flex-end; align-items: center; font-size: 15px; font-weight: 500">
+<a href="#goals" style="color: #3B4254; text-decoration: none; padding: 10px 2px">What we work toward</a>
+<a href="#research" style="color: #3B4254; text-decoration: none; padding: 10px 2px">Research</a>
+<a href="#products" style="color: #3B4254; text-decoration: none; padding: 10px 2px">Products</a>
+<a href="https://github.com/Primaris-Research-Group" style="color: #3B4254; text-decoration: none; padding: 10px 2px">GitHub</a>
+<a href="https://docs.primaris-research.org/procurator/" style="background: #0A0C12; color: #FFFFFF; text-decoration: none; padding: 11px 18px; border-radius: 10px; font-weight: 600">PROCURATOR →</a>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<section style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 56px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 999 1 520px; min-width: 0">
+<p style="margin: 0 0 18px; font-family: 'Geist Mono', monospace; font-size: 13px; letter-spacing: 0.14em; color: #156A97">PRIMARIS RESEARCH GROUP</p>
+<h1 style="margin: 0; font-size: clamp(36px, 5vw, 60px); line-height: 1.06; letter-spacing: -0.03em; font-weight: 600; text-wrap: balance">AI that does real work, with people in charge.</h1>
+<p style="margin: 22px 0 0; font-size: 19px; line-height: 1.6; color: #3B4254; max-width: 600px">We are physicians and engineers. We build open-source AI agents for professional work, test them on live systems, and publish what they can and cannot do yet.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px">
+<a href="#products" style="background: #0A0C12; color: #FFFFFF; text-decoration: none; padding: 14px 22px; border-radius: 10px; font-weight: 600; font-size: 16px">Meet PROCURATOR</a>
+<a href="#research" style="background: #FFFFFF; color: #0A0C12; text-decoration: none; padding: 13px 21px; border-radius: 10px; font-weight: 600; font-size: 16px; border: 1px solid #C5CBD8">Read about our research</a>
+</div>
+<p style="margin: 22px 0 0; font-family: 'Geist Mono', monospace; font-size: 13px; color: #5A6378">Open source · Apache-2.0 · Self-hosted</p>
+</div>
+<aside aria-label="How we report progress" style="flex: 1 1 360px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E7EE; border-radius: 18px; padding: 26px 26px 22px; box-shadow: 0 10px 30px rgba(10,12,18,0.06)">
+<p style="margin: 0 0 16px; font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #5A6378">HOW WE REPORT PROGRESS</p>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; gap: 14px; align-items: baseline"><span style="flex: none; width: 118px; font-size: 13px; font-weight: 600; color: #0E5A80; background: #E3F3FB; border-radius: 6px; padding: 4px 8px">Proven</span><span style="font-size: 15px; line-height: 1.45; color: #3B4254">Worked live on real accounts, with the date recorded.</span></div>
+<div style="display: flex; gap: 14px; align-items: baseline"><span style="flex: none; width: 118px; font-size: 13px; font-weight: 600; color: #7A4D05; background: #FDF1DC; border-radius: 6px; padding: 4px 8px">Partly proven</span><span style="font-size: 15px; line-height: 1.45; color: #3B4254">Some paths proven live, others still to run.</span></div>
+<div style="display: flex; gap: 14px; align-items: baseline"><span style="flex: none; width: 118px; font-size: 13px; font-weight: 600; color: #3B4254; background: #EEF0F4; border-radius: 6px; padding: 4px 8px">Tested</span><span style="font-size: 15px; line-height: 1.45; color: #3B4254">Passes automated and lab tests; live run pending.</span></div>
+<div style="display: flex; gap: 14px; align-items: baseline"><span style="flex: none; width: 118px; font-size: 13px; font-weight: 600; color: #3B4254; border: 1px dashed #9AA3B5; border-radius: 6px; padding: 3px 7px">Planned</span><span style="font-size: 15px; line-height: 1.45; color: #3B4254">Being built. Not claimed until it runs.</span></div>
+</div>
+<div style="margin-top: 20px; padding-top: 18px; border-top: 1px solid #E4E7EE">
+<p style="margin: 0 0 6px; font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.1em; color: #5A6378">LATEST PUBLISHED RESULT</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #0A0C12"><b>PROCURATOR live pilot:</b> 40 tasks from public web benchmarks, graded blind. 17 passed. The rerun after the browsing rework is next, and is published either way.</p>
+</div>
+</aside>
+</section>
+
+<section id="goals" style="background: #FFFFFF; border-top: 1px solid #E4E7EE; border-bottom: 1px solid #E4E7EE">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 48px; align-items: end">
+<h2 style="margin: 0; font-size: 34px; letter-spacing: -0.02em; font-weight: 600; flex: 0 0 auto">What we work toward</h2>
+<p style="margin: 0; flex: 1 1 420px; font-size: 16.5px; line-height: 1.6; color: #3B4254">Primaris Research Group is a small team of physicians and AI/ML engineers. We hold our software to the same standard as our studies: say what is proven, and show how.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 30px">
+<article style="flex: 1 1 240px; min-width: 0; border: 1px solid #E4E7EE; border-radius: 16px; padding: 24px">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#156A97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 19 6v5.5c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V6z"></path><path d="m8.8 12 2.2 2.2 4.4-4.6"></path></svg>
+<h3 style="margin: 14px 0 8px; font-size: 19px; font-weight: 600">People stay in charge</h3>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #3B4254">Agents handle the routine steps. Anything final, like a message, a submission or a payment, waits for a person and is bound to exactly what they approved.</p>
+</article>
+<article style="flex: 1 1 240px; min-width: 0; border: 1px solid #E4E7EE; border-radius: 16px; padding: 24px">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#156A97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"></path><path d="M6.5 16.5v-4M11 16.5V8.5M15.5 16.5v-6M20 16.5V5"></path></svg>
+<h3 style="margin: 14px 0 8px; font-size: 19px; font-weight: 600">Evidence before claims</h3>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #3B4254">Every capability carries a proof level. Pilot results are published as they are, failures included.</p>
+</article>
+<article style="flex: 1 1 240px; min-width: 0; border: 1px solid #E4E7EE; border-radius: 16px; padding: 24px">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#156A97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="6.5" rx="1.6"></rect><rect x="4" y="13.5" width="16" height="6.5" rx="1.6"></rect><path d="M7.5 7.25h.01M7.5 16.75h.01"></path></svg>
+<h3 style="margin: 14px 0 8px; font-size: 19px; font-weight: 600">Your machines, your data</h3>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #3B4254">Our software is open source and runs on hardware you control. Our research uses synthetic, de-identified or public data.</p>
+</article>
+<article style="flex: 1 1 240px; min-width: 0; border: 1px solid #E4E7EE; border-radius: 16px; padding: 24px">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#156A97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg>
+<h3 style="margin: 14px 0 8px; font-size: 19px; font-weight: 600">Time back for professionals</h3>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #3B4254">We start with the paperwork that crowds out the real job: portals, forms, phone calls and notes.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section id="research" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 48px; align-items: end">
+<h2 style="margin: 0; font-size: 34px; letter-spacing: -0.02em; font-weight: 600; flex: 0 0 auto">Research</h2>
+<p style="margin: 0; flex: 1 1 420px; font-size: 16.5px; line-height: 1.6; color: #3B4254">We study how AI agents and local models behave on real work, and how to evaluate them honestly. Our studies use synthetic patients, are registered before any rated run, and are reported whatever they show.</p>
+</div>
+
+<h3 style="margin: 40px 0 18px; font-size: 22px; font-weight: 600">Studies</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<article style="flex: 1 1 480px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E7EE; border-radius: 18px; padding: 28px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #5A6378">STUDY · CLINICAL DOCUMENTATION</span>
+<span style="font-size: 13px; font-weight: 600; color: #7A4D05; background: #FDF1DC; border-radius: 6px; padding: 4px 9px">Protocol adopted · Oct 2026</span>
+</div>
+<h4 style="margin: 16px 0 6px; font-size: 26px; letter-spacing: -0.01em; font-weight: 600">FIDELIS-1</h4>
+<p style="margin: 0; font-size: 17px; line-height: 1.5; font-weight: 500">Does a verification package keep a local model's clinical notes faithful to their source?</p>
+<p style="margin: 10px 0 0; font-size: 14.5px; line-height: 1.6; color: #5A6378">FIDELIS: fidelity of delivered inpatient note synthesis. Fidelis is Latin for faithful, the property under test.</p>
+<dl style="margin: 20px 0 0; display: flex; flex-direction: column; gap: 14px; font-size: 15px; line-height: 1.55">
+<div><dt style="font-weight: 600">Question</dt><dd style="margin: 2px 0 0; color: #3B4254">When the same saved draft is checked and corrected before delivery, do more notes arrive with no major error against their source, and at what cost in refusals, extra model calls and time?</dd></div>
+<div><dt style="font-weight: 600">Design</dt><dd style="margin: 2px 0 0; color: #3B4254">60 new synthetic inpatient internal-medicine cases. Two open models, Gemma 4 12B and 26B, on one 24 GB laptop. Verification off versus on, from identical saved drafts: a paired 2 × 2 design.</dd></div>
+<div><dt style="font-weight: 600">Rating</dt><dd style="margin: 2px 0 0; color: #3B4254">Three physicians, masked to model and condition, score each note against its source and a reference key. The third settles disagreements.</dd></div>
+<div><dt style="font-weight: 600">Primary outcome</dt><dd style="margin: 2px 0 0; color: #3B4254">A usable note with no major fidelity error. A note that is never delivered counts as a failure.</dd></div>
+<div><dt style="font-weight: 600">Not claimed</dt><dd style="margin: 2px 0 0; color: #3B4254">Any comparison with cloud models, or real-world error rates.</dd></div>
+<div><dt style="font-weight: 600">Next</dt><dd style="margin: 2px 0 0; color: #3B4254">Registration on OSF before any rated run, then a preprint.</dd></div>
+</dl>
+</article>
+<article style="flex: 1 1 480px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E7EE; border-radius: 18px; padding: 28px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #5A6378">STUDY · HEALTH ADMINISTRATION</span>
+<span style="font-size: 13px; font-weight: 600; color: #7A4D05; background: #FDF1DC; border-radius: 6px; padding: 4px 9px">Protocol final · Oct 2026</span>
+</div>
+<h4 style="margin: 16px 0 6px; font-size: 26px; letter-spacing: -0.01em; font-weight: 600">PACE-AI Study 1</h4>
+<p style="margin: 0; font-size: 17px; line-height: 1.5; font-weight: 500">Can an agentic workflow handle Medicare prior authorization in primary care?</p>
+<p style="margin: 10px 0 0; font-size: 14.5px; line-height: 1.6; color: #5A6378">A three-arm, in-silico comparative effectiveness study on synthetic patients, with physician adjudication.</p>
+<dl style="margin: 20px 0 0; display: flex; flex-direction: column; gap: 14px; font-size: 15px; line-height: 1.55">
+<div><dt style="font-weight: 600">Question</dt><dd style="margin: 2px 0 0; color: #3B4254">Does an agentic workflow handle prior-authorization cases at least as well as a single model call, and better than a rules-based standards comparator?</dd></div>
+<div><dt style="font-weight: 600">Design</dt><dd style="margin: 2px 0 0; color: #3B4254">Every synthetic Medicare case goes through all three arms: an agentic workflow, a single-call language model, and a deterministic comparator built on the HL7 Da Vinci standards. Criteria come from four real payers' published policies.</dd></div>
+<div><dt style="font-weight: 600">Primary outcome</dt><dd style="margin: 2px 0 0; color: #3B4254">Successful case handling: the right action, grounded in the record, usable without rework. Holding a case for missing documentation counts when that is the right call.</dd></div>
+<div><dt style="font-weight: 600">Scale</dt><dd style="margin: 2px 0 0; color: #3B4254">780 or 1,100 cases, fixed in advance by a registered rule after a 240-case statistical pilot.</dd></div>
+<div><dt style="font-weight: 600">Rating</dt><dd style="margin: 2px 0 0; color: #3B4254">A panel of physician adjudicators verifies the reference labels and rates the outputs, blind to which arm produced them.</dd></div>
+<div><dt style="font-weight: 600">Next</dt><dd style="margin: 2px 0 0; color: #3B4254">Stage 1 registration on OSF, then the statistical pilot.</dd></div>
+</dl>
+</article>
+</div>
+
+<h3 style="margin: 44px 0 18px; font-size: 22px; font-weight: 600">Ongoing work</h3>
+<div style="background: #FFFFFF; border: 1px solid #E4E7EE; border-radius: 18px; overflow: hidden">
+<div style="display: flex; flex-wrap: wrap; gap: 10px 32px; padding: 24px 28px; border-bottom: 1px solid #E4E7EE">
+<h3 style="margin: 0; flex: 1 1 260px; font-size: 19px; font-weight: 600">Safe agents for real accounts</h3>
+<p style="margin: 0; flex: 999 1 420px; font-size: 15.5px; line-height: 1.6; color: #3B4254">Approvals bound to exact content, sign-in through a local vault the model never reads, and adversarial sign-in test suites.</p>
+<span style="flex: 0 0 auto; align-self: start; font-size: 13px; font-weight: 600; color: #0E5A80; background: #E3F3FB; border-radius: 6px; padding: 4px 9px">Ongoing · in PROCURATOR</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px 32px; padding: 24px 28px">
+<h3 style="margin: 0; flex: 1 1 260px; font-size: 19px; font-weight: 600">Live-web agent evaluation</h3>
+<p style="margin: 0; flex: 999 1 420px; font-size: 15.5px; line-height: 1.6; color: #3B4254">A browsing lab on our own test domains, and live pilots graded blind by a person. The first pilot ran 40 tasks; the rerun after the browsing rework is next.</p>
+<span style="flex: 0 0 auto; align-self: start; font-size: 13px; font-weight: 600; color: #0E5A80; background: #E3F3FB; border-radius: 6px; padding: 4px 9px">First pilot · Nov 2026</span>
+</div>
+</div>
+</section>
+
+<section id="products" style="max-width: 1200px; margin: 0 auto; padding: 16px 24px 72px">
+<h2 style="margin: 0 0 28px; font-size: 34px; letter-spacing: -0.02em; font-weight: 600">Products</h2>
+<article style="background: #0A0C12; color: #EDEFF3; border-radius: 22px; padding: 40px; display: flex; flex-wrap: wrap; gap: 36px 48px">
+<div style="flex: 999 1 460px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 14px">
+<img src="assets/procurator-mark.svg" alt="" width="52" height="52" style="width: 52px; height: 52px">
+<span style="font-weight: 700; font-size: 22px; letter-spacing: 0.12em">PROCURATOR</span>
+</div>
+<h3 style="margin: 22px 0 12px; font-size: clamp(26px, 3vw, 36px); line-height: 1.15; letter-spacing: -0.02em; font-weight: 600; color: #FFFFFF">The open-source AI agent for professionals.</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #C5CBD8; max-width: 560px">It signs in to your portals, files the claim, makes the phone call and works your inbox, from your own server and your own computers. Every send, submit and purchase waits for your approval.</p>
+<dl style="margin: 22px 0 0; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px; line-height: 1.5; max-width: 560px">
+<div style="display: flex; gap: 14px"><dt style="flex: 0 0 130px; font-family: 'Geist Mono', monospace; font-size: 12.5px; color: #3BB8EE; padding-top: 2px">YOUR SERVER</dt><dd style="margin: 0; color: #C5CBD8">The agent gateway, plus a broker that holds every rule and checks every approval outside the model.</dd></div>
+<div style="display: flex; gap: 14px"><dt style="flex: 0 0 130px; font-family: 'Geist Mono', monospace; font-size: 12.5px; color: #3BB8EE; padding-top: 2px">YOUR COMPUTERS</dt><dd style="margin: 0; color: #C5CBD8">Chrome on your Mac or PC, already signed in. Passwords stay sealed on your machines.</dd></div>
+<div style="display: flex; gap: 14px"><dt style="flex: 0 0 130px; font-family: 'Geist Mono', monospace; font-size: 12.5px; color: #3BB8EE; padding-top: 2px">YOUR KEYS</dt><dd style="margin: 0; color: #C5CBD8">The model provider and phone number you choose. No PROCURATOR cloud, no telemetry.</dd></div>
+</dl>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12.5px; color: #3BB8EE; border: 1px solid #2B3245; border-radius: 6px; padding: 5px 9px">Public preview · 0.56.2</span>
+<span style="font-family: 'Geist Mono', monospace; font-size: 12.5px; color: #C5CBD8; border: 1px solid #2B3245; border-radius: 6px; padding: 5px 9px">Apache-2.0</span>
+<span style="font-family: 'Geist Mono', monospace; font-size: 12.5px; color: #C5CBD8; border: 1px solid #2B3245; border-radius: 6px; padding: 5px 9px">Built on OpenClaw</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px">
+<a href="https://docs.primaris-research.org/procurator/" style="background: #F1A429; color: #1A1203; text-decoration: none; padding: 14px 22px; border-radius: 10px; font-weight: 700; font-size: 16px">Read the docs</a>
+<a href="https://github.com/Primaris-Research-Group/procurator-core" style="color: #FFFFFF; text-decoration: none; padding: 13px 21px; border-radius: 10px; font-weight: 600; font-size: 16px; border: 1px solid #3B4254">View on GitHub</a>
+</div>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; background: #10131C; border: 1px solid #1F2534; border-radius: 16px; padding: 22px 24px">
+<p style="margin: 0 0 14px; font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #9AA3B5">WHAT IT DOES TODAY</p>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column">
+<li style="display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid #1F2534; font-size: 15px"><span>Files a pet insurance claim, start to finish</span><span style="flex: none; color: #3BB8EE; font-weight: 600; font-size: 13px">Proven</span></li>
+<li style="display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid #1F2534; font-size: 15px"><span>Phone calls you can listen in on</span><span style="flex: none; color: #3BB8EE; font-weight: 600; font-size: 13px">Proven</span></li>
+<li style="display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid #1F2534; font-size: 15px"><span>Vault sign-in with Face ID</span><span style="flex: none; color: #3BB8EE; font-weight: 600; font-size: 13px">Proven</span></li>
+<li style="display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid #1F2534; font-size: 15px"><span>Reads your health portal, on your computer</span><span style="flex: none; color: #F1A429; font-weight: 600; font-size: 13px">Partly proven</span></li>
+<li style="display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; font-size: 15px"><span>Builds your cart at three retailers</span><span style="flex: none; color: #F1A429; font-weight: 600; font-size: 13px">Partly proven</span></li>
+</ul>
+<a href="https://docs.primaris-research.org/procurator/" style="display: inline-block; margin-top: 14px; color: #3BB8EE; font-size: 14.5px; font-weight: 600">See every capability and its proof →</a>
+</div>
+</article>
+
+<h3 style="margin: 44px 0 6px; font-size: 22px; font-weight: 600">Also in the lab</h3>
+<p style="margin: 0; font-size: 15.5px; color: #5A6378">Earlier stages, described briefly. Each gets its own page when it is ready.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; margin-top: 22px">
+<article style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E7EE; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><h4 style="margin: 0; font-size: 18px; font-weight: 600">PROCURATOR-X</h4><span style="font-size: 12.5px; font-weight: 600; color: #3B4254; border: 1px dashed #9AA3B5; border-radius: 6px; padding: 3px 8px">Planned</span></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4254">A coding layer: agents that build and test code on your own machines and finish with a draft pull request you review.</p>
+</article>
+<article style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E7EE; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><h4 style="margin: 0; font-size: 18px; font-weight: 600">PROCURATOR-M</h4><span style="font-size: 12.5px; font-weight: 600; color: #3B4254; background: #EEF0F4; border-radius: 6px; padding: 4px 8px">In design</span></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4254">Paperwork for clinicians, starting with credentialing and license renewals.</p>
+</article>
+<article style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E7EE; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><h4 style="margin: 0; font-size: 18px; font-weight: 600">Clinical Note Assistant</h4><span style="font-size: 12.5px; font-weight: 600; color: #7A4D05; background: #FDF1DC; border-radius: 6px; padding: 4px 8px">Research prototype</span></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4254">A drafting aid for physicians on an open model that runs on a laptop. Every problem traces to the source, and nothing is kept between patients. Its verification package is what FIDELIS-1 tests.</p>
+</article>
+<article style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E7EE; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><h4 style="margin: 0; font-size: 18px; font-weight: 600">Agent benchmark suites</h4><span style="font-size: 12.5px; font-weight: 600; color: #3B4254; border: 1px dashed #9AA3B5; border-radius: 6px; padding: 3px 8px">Planned</span></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4254">Our browsing and sign-in test suites, released as an open benchmark with a held-out set.</p>
+</article>
+<article style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E7EE; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><h4 style="margin: 0; font-size: 18px; font-weight: 600">Research workspace</h4><span style="font-size: 12.5px; font-weight: 600; color: #3B4254; background: #EEF0F4; border-radius: 6px; padding: 4px 8px">Internal</span></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4254">Where our team plans, runs and reviews research tasks, with AI assistance and a human sign-off on every result.</p>
+</article>
+<article style="flex: 1 1 300px; min-width: 0; background: #F5F6F9; border: 1px dashed #C5CBD8; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px">
+<h4 style="margin: 0; font-size: 18px; font-weight: 600">More research tools</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4254">Announced when their studies are preregistered, so the methods come before the marketing.</p>
+</article>
+</div>
+</section>
+
+<section aria-label="Open by default" style="background: #FFFFFF; border-top: 1px solid #E4E7EE; border-bottom: 1px solid #E4E7EE">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 24px; display: flex; flex-wrap: wrap; gap: 28px 48px">
+<div style="flex: 1 1 260px; min-width: 0"><h3 style="margin: 0 0 8px; font-size: 18px; font-weight: 600">Open source</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4254">Code under Apache-2.0 on <a href="https://github.com/Primaris-Research-Group">GitHub</a>. Read every line before you run it.</p></div>
+<div style="flex: 1 1 260px; min-width: 0"><h3 style="margin: 0 0 8px; font-size: 18px; font-weight: 600">Security reports</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4254">Found a problem? Report it privately through <a href="https://github.com/Primaris-Research-Group/procurator-core/security">GitHub security advisories</a>.</p></div>
+<div style="flex: 1 1 260px; min-width: 0"><h3 style="margin: 0 0 8px; font-size: 18px; font-weight: 600">Said plainly</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4254">Our software has not been independently audited yet. It is research software, not medical advice and not a medical device.</p></div>
+</div>
+</section>
+
+<section id="contact" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px">
+<div style="background: #FFFFFF; border: 1px solid #E4E7EE; border-radius: 22px; padding: 40px; display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center">
+<div style="flex: 999 1 420px; min-width: 0">
+<h2 style="margin: 0; font-size: 30px; letter-spacing: -0.02em; font-weight: 600">Work with us</h2>
+<p style="margin: 12px 0 0; font-size: 16.5px; line-height: 1.6; color: #3B4254">Research collaborations, evaluation partners, testers and questions are all welcome.</p>
+</div>
+<div style="flex: 1 1 260px; display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://github.com/Primaris-Research-Group/procurator-core/discussions" style="background: #0A0C12; color: #FFFFFF; text-decoration: none; padding: 14px 22px; border-radius: 10px; font-weight: 600; font-size: 16px">Start a discussion</a>
+<a href="https://github.com/Primaris-Research-Group/procurator-core" style="background: #FFFFFF; color: #0A0C12; text-decoration: none; padding: 13px 21px; border-radius: 10px; font-weight: 600; font-size: 16px; border: 1px solid #C5CBD8">Follow on GitHub</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer style="border-top: 1px solid #E4E7EE; background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px 36px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; font-size: 14px; color: #5A6378">
+<span style="display: flex; align-items: center; gap: 10px; color: #0A0C12; font-weight: 600"><svg width="24" height="24" viewBox="7.0 6.5 498.8 499.5" aria-hidden="true"><path fill="#0A0C12" fill-rule="evenodd" d="M290.5 169.8L222.0 169.8L177.5 214.5L178.0 419.8L214.5 419.2L214.8 339.0L290.2 339.0L335.0 294.2L335.0 214.5ZM238.5 206.2L274.2 206.2L298.0 229.8L298.0 278.5L275.0 302.0L214.2 301.2L214.2 230.2ZM325.2 93.2L187.8 92.8L95.5 184.5L95.0 437.5L131.0 473.8L132.2 201.2L203.2 129.8L308.8 129.5L380.0 200.8L379.8 312.8L310.0 382.8L238.2 383.0L238.5 419.8L325.2 419.5L416.8 327.8L416.8 184.5ZM154.8 14.8L15.0 154.2L15.5 358.0L71.5 413.2L71.8 362.8L52.2 343.0L52.2 169.8L170.5 51.8L342.2 52.0L460.0 169.5L460.0 342.8L342.2 460.0L170.2 460.2L156.0 447.0L156.0 497.2L357.5 497.5L497.0 358.2L497.0 153.5L357.5 14.8Z"></path></svg>Primaris Research Group</span>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 8px 22px"><a href="https://docs.primaris-research.org/procurator/" style="color: #3B4254">PROCURATOR docs</a><a href="https://github.com/Primaris-Research-Group" style="color: #3B4254">GitHub</a><a href="https://github.com/Primaris-Research-Group/procurator-core/security" style="color: #3B4254">Security</a></nav>
+<span>© 2026 Primaris Research Group</span>
+</div>
+</footer>
+</div>
+</body>
+</html>
