@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contribute · Primaris Research Group</title>
+<meta name="description" content="Ways to help Primaris Research Group: contribute code to PROCURATOR, take part in studies as a clinician, test the software and report what broke, or bring a workflow or your expertise.">
+<link rel="canonical" href="https://www.primaris-research.org/contribute/">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.primaris-research.org/contribute/">
+<meta property="og:title" content="Contribute · Primaris Research Group">
+<meta property="og:description" content="Ways to help Primaris Research Group: contribute code to PROCURATOR, take part in studies as a clinician, test the software and report what broke, or bring a workflow or your expertise.">
+<meta property="og:image" content="https://www.primaris-research.org/assets/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:400;font-display:swap;src:url("/assets/fonts/montserrat-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:500;font-display:swap;src:url("/assets/fonts/montserrat-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:600;font-display:swap;src:url("/assets/fonts/montserrat-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:700;font-display:swap;src:url("/assets/fonts/montserrat-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Geist Mono";font-style:normal;font-weight:400;font-display:swap;src:url("/assets/fonts/geist-mono-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Geist Mono";font-style:normal;font-weight:500;font-display:swap;src:url("/assets/fonts/geist-mono-latin-500-normal.woff2") format("woff2")}
+html{scroll-behavior:smooth}
+body{margin:0;background:#F5F6F9;-webkit-font-smoothing:antialiased}
+a{color:#156A97}a:hover{color:#0E4F72}
+a:focus-visible{outline:3px solid #3BB8EE;outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:#0A0C12;color:#FFFFFF;padding:10px 14px;border-radius:8px;z-index:10;font-family:Montserrat,system-ui,sans-serif;font-weight:600;text-decoration:none}
+.skip:focus{left:8px}
+@media (max-width:560px){
+  #products article{padding:28px 22px !important}
+  #products dl div{flex-direction:column;gap:2px !important}
+  #products dl dt{flex:none !important}
+  #contact > div{padding:28px 22px !important}
+  section h2{font-size:28px !important;flex:1 1 auto !important}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.wrap{max-width:1200px;margin:0 auto;padding-left:24px;padding-right:24px}
+.eyebrow{margin:0 0 14px;font-family:'Geist Mono', monospace;font-size:12.5px;letter-spacing:.14em;color:#156A97}
+.card{background:#FFFFFF;border:1px solid #E4E7EE;border-radius:18px;padding:28px}
+.card h3{margin:0 0 8px;font-size:20px;font-weight:600}
+.card p,.card li{font-size:15.5px;line-height:1.6;color:#3B4254}
+.card p{margin:0 0 12px}.card ul{margin:0 0 14px;padding-left:20px}.card li{margin:0 0 6px}
+.btn{display:inline-block;background:#0A0C12;color:#FFFFFF;text-decoration:none;padding:13px 20px;border-radius:10px;font-weight:600;font-size:15.5px}
+.btn:hover{color:#FFFFFF}.btn.ghost{background:#FFFFFF;color:#0A0C12;border:1px solid #C5CBD8;padding:12px 19px}.btn.ghost:hover{color:#0A0C12}
+.way{display:flex;flex-wrap:wrap;gap:20px 48px;padding:44px 0;border-top:1px solid #E4E7EE}
+.way>div:first-child{flex:1 1 300px;min-width:0}.way>div:last-child{flex:999 1 520px;min-width:0}
+.way h2{margin:0;font-size:30px;letter-spacing:-.02em;font-weight:600}
+.way .who{margin:10px 0 0;font-size:15px;line-height:1.55;color:#5A6378}
+@media (max-width:560px){.card{padding:22px}.way{padding:34px 0}.dark{padding:28px 22px !important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div style="font-family: Montserrat, 'Helvetica Neue', Arial, system-ui, sans-serif; color: #0A0C12; background: #F5F6F9; min-height: 100vh">
+<header style="background: #FFFFFF; border-bottom: 1px solid #E4E7EE">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px">
+<a href="/" aria-label="Primaris Research Group, home" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #0A0C12">
+<svg width="36" height="36" viewBox="7.0 6.5 498.8 499.5" aria-hidden="true"><path fill="#0A0C12" fill-rule="evenodd" d="M290.5 169.8L222.0 169.8L177.5 214.5L178.0 419.8L214.5 419.2L214.8 339.0L290.2 339.0L335.0 294.2L335.0 214.5ZM238.5 206.2L274.2 206.2L298.0 229.8L298.0 278.5L275.0 302.0L214.2 301.2L214.2 230.2ZM325.2 93.2L187.8 92.8L95.5 184.5L95.0 437.5L131.0 473.8L132.2 201.2L203.2 129.8L308.8 129.5L380.0 200.8L379.8 312.8L310.0 382.8L238.2 383.0L238.5 419.8L325.2 419.5L416.8 327.8L416.8 184.5ZM154.8 14.8L15.0 154.2L15.5 358.0L71.5 413.2L71.8 362.8L52.2 343.0L52.2 169.8L170.5 51.8L342.2 52.0L460.0 169.5L460.0 342.8L342.2 460.0L170.2 460.2L156.0 447.0L156.0 497.2L357.5 497.5L497.0 358.2L497.0 153.5L357.5 14.8Z"></path></svg>
+<span style="display: flex; flex-direction: column; line-height: 1.1"><span style="font-weight: 700; font-size: 17px; letter-spacing: 0.14em">PRIMARIS</span><span style="font-family: 'Geist Mono', monospace; font-size: 10.5px; letter-spacing: 0.16em; color: #5A6378">RESEARCH GROUP</span></span>
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 6px 22px; flex: 1 1 auto; justify-content: flex-end; align-items: center; font-size: 15px; font-weight: 500">
+<a href="/#research" style="color: #3B4254; text-decoration: none; padding: 10px 2px">Research</a>
+<a href="/#products" style="color: #3B4254; text-decoration: none; padding: 10px 2px">Products</a>
+<a href="/contribute/" aria-current="page" style="color: #0A0C12; text-decoration: none; padding: 10px 2px; font-weight: 600; border-bottom: 2px solid #156A97">Contribute</a>
+<a href="https://github.com/Primaris-Research-Group" style="color: #3B4254; text-decoration: none; padding: 10px 2px">GitHub</a>
+<a href="https://procurator.primaris-research.org/" style="background: #0A0C12; color: #FFFFFF; text-decoration: none; padding: 11px 18px; border-radius: 10px; font-weight: 600">PROCURATOR →</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<section class="wrap" style="padding-top: 64px; padding-bottom: 48px; display: flex; flex-wrap: wrap; gap: 40px 48px; align-items: center">
+<div style="flex: 999 1 520px; min-width: 0">
+<p class="eyebrow">CONTRIBUTE</p>
+<h1 style="margin: 0; font-size: clamp(34px, 4.6vw, 54px); line-height: 1.08; letter-spacing: -0.03em; font-weight: 600; text-wrap: balance">Build, test and study AI agents with us.</h1>
+<p style="margin: 20px 0 0; font-size: 18.5px; line-height: 1.6; color: #3B4254; max-width: 620px">We build open-source AI agents for professional work and publish what they can and cannot do yet. You can help whether you write code, practise medicine, or want to run the software and tell us where it broke.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px">
+<a class="btn" href="#code">Start with the code</a>
+<a class="btn ghost" href="#research">Take part as a clinician</a>
+</div>
+</div>
+<aside aria-label="Where help counts most right now" class="card" style="flex: 1 1 360px; min-width: 0; padding: 26px; box-shadow: 0 10px 30px rgba(10,12,18,0.06)">
+<p style="margin: 0 0 14px; font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #5A6378">WHERE HELP COUNTS MOST RIGHT NOW</p>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px">
+<li style="display: flex; gap: 12px; margin: 0"><span style="flex: none; font-family: 'Geist Mono', monospace; font-size: 13px; color: #156A97; padding-top: 2px">01</span><span style="color: #0A0C12">Install the PROCURATOR preview on your own server and computer, and <a href="#testing">tell us where setup stopped</a>.</span></li>
+<li style="display: flex; gap: 12px; margin: 0"><span style="flex: none; font-family: 'Geist Mono', monospace; font-size: 13px; color: #156A97; padding-top: 2px">02</span><span style="color: #0A0C12">Suggest real web tasks for the next live pilot. The first ran 40 tasks, graded blind; 17 passed.</span></li>
+<li style="display: flex; gap: 12px; margin: 0"><span style="flex: none; font-family: 'Geist Mono', monospace; font-size: 13px; color: #156A97; padding-top: 2px">03</span><span style="color: #0A0C12">Physicians: <a href="#research">ask to hear</a> when a rating panel opens.</span></li>
+</ol>
+</aside>
+</section>
+
+<div style="background: #FFFFFF; border-top: 1px solid #E4E7EE; border-bottom: 1px solid #E4E7EE">
+<div class="wrap">
+
+<section id="code" class="way" style="border-top: 0">
+<div>
+<p class="eyebrow">01 · CODE</p>
+<h2>Work on PROCURATOR</h2>
+<p class="who">For engineers, and for people who direct coding agents.</p>
+</div>
+<div>
+<p style="margin: 0 0 14px; font-size: 16.5px; line-height: 1.6; color: #3B4254">PROCURATOR's core is public under Apache-2.0. It is small enough to read, and strict about a few rules: every action that sends, submits, calls or pays goes through one approval path, and every change comes with its tests.</p>
+<p style="margin: 0 0 10px; font-size: 15px; font-weight: 600">Good first contributions</p>
+<ul style="margin: 0 0 20px; padding-left: 20px; font-size: 15.5px; line-height: 1.6; color: #3B4254">
+<li>A lab page for a web-page pattern that breaks the agent's reader, with the test that shows it.</li>
+<li>A runbook for a problem you solved on your own install.</li>
+<li>A platform kit for a vendor's page runtime.</li>
+<li>Clearer wording in a manual topic.</li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn" href="https://github.com/Primaris-Research-Group/procurator-core/blob/main/CONTRIBUTING.md">Read the contributing guide</a>
+<a class="btn ghost" href="https://github.com/Primaris-Research-Group/procurator-core/issues">Open issues</a>
+<a class="btn ghost" href="https://github.com/Primaris-Research-Group/procurator-core/discussions">Discussions</a>
+</div>
+<p style="margin: 18px 0 0; font-size: 14.5px; line-height: 1.6; color: #5A6378">Working with Claude Code, Codex or Cursor? <a href="https://github.com/Primaris-Research-Group/procurator-core/blob/main/AGENTS.md">AGENTS.md</a> gives your agent the same rules. Security problems go privately to <a href="https://github.com/Primaris-Research-Group/procurator-core/security">GitHub security advisories</a> or <a href="mailto:security@primaris-research.org" style="color: #156A97; font-weight: 600"><span style="white-space: nowrap">security@</span><wbr><span style="white-space: nowrap">primaris-research.org</span></a>, not to a public issue.</p>
+</div>
+</section>
+
+<section id="research" class="way">
+<div>
+<p class="eyebrow">02 · RESEARCH</p>
+<h2>Take part in our studies</h2>
+<p class="who">For physicians and other clinicians, and for researchers who study AI evaluation.</p>
+</div>
+<div>
+<p style="margin: 0 0 14px; font-size: 16.5px; line-height: 1.6; color: #3B4254">Our studies depend on clinicians' judgment. Physicians rate what the systems produce without knowing which system produced it. The studies use synthetic patients, so no patient data is involved, and each protocol is registered before any rated run.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div class="card" style="flex: 1 1 280px; min-width: 0; background: #F5F6F9; padding: 22px">
+<h3 style="font-size: 17px">Clinicians</h3>
+<p style="margin: 0">Write to us and say what you practise. When a rating panel or study that fits you opens, we send that study's own information sheet, and you decide then. Writing commits you to nothing.</p>
+</div>
+<div class="card" style="flex: 1 1 280px; min-width: 0; background: #F5F6F9; padding: 22px">
+<h3 style="font-size: 17px">Researchers</h3>
+<p style="margin: 0">We welcome critique of a protocol before it runs, replication of a result after, and joint work on how to evaluate agents on live systems. <a href="/#research">Our current studies</a> are on the home page.</p>
+</div>
+</div>
+<p style="margin: 18px 0 0; font-size: 16px"><a href="mailto:research@primaris-research.org" style="color: #0A0C12; font-weight: 600"><span style="white-space: nowrap">research@</span><wbr><span style="white-space: nowrap">primaris-research.org</span></a></p>
+</div>
+</section>
+
+<section id="testing" class="way">
+<div>
+<p class="eyebrow">03 · TESTING</p>
+<h2>Run it and tell us what broke</h2>
+<p class="who">For anyone willing to set up a server and try real tasks.</p>
+</div>
+<div>
+<p style="margin: 0 0 14px; font-size: 16.5px; line-height: 1.6; color: #3B4254">A capability moves up our proof scale only when a live run is recorded. Reports from installs other than our own are the fastest way to find what we cannot see.</p>
+<ul style="margin: 0 0 20px; padding-left: 20px; font-size: 15.5px; line-height: 1.6; color: #3B4254">
+<li><b style="font-weight: 600; color: #0A0C12">Install the public preview</b> and note the step where you needed help or gave up.</li>
+<li><b style="font-weight: 600; color: #0A0C12">Report a task that failed:</b> which site or kind of page, what you asked, what happened. Leave out passwords, account numbers and anything personal.</li>
+<li><b style="font-weight: 600; color: #0A0C12">Suggest tasks for the next live pilot:</b> ordinary errands on public websites that a person could grade pass or fail.</li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn" href="https://docs.primaris-research.org/procurator/setup/install/">Install guide</a>
+<a class="btn ghost" href="https://github.com/Primaris-Research-Group/procurator-core/discussions">Report in Discussions</a>
+</div>
+</div>
+</section>
+
+<section id="partner" class="way">
+<div>
+<p class="eyebrow">04 · PARTNERS</p>
+<h2>Bring a workflow, a program or your expertise</h2>
+<p class="who">For organizations and for professionals outside engineering and medicine.</p>
+</div>
+<div>
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div><h3 style="margin: 0 0 4px; font-size: 17px; font-weight: 600">Evaluation partners</h3><p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #3B4254">If your team has an administrative workflow you would like an agent tested on, we can design a pilot together and publish what it shows.</p></div>
+<div><h3 style="margin: 0 0 4px; font-size: 17px; font-weight: 600">Programs we can apply to</h3><p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #3B4254">If you run a research-access, compute or device-lab program that a small open-source research group can apply to, point us to it.</p></div>
+<div><h3 style="margin: 0 0 4px; font-size: 17px; font-weight: 600">Professional review</h3><p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #3B4254">Security reviewers, privacy and health-law specialists, statisticians: an hour of your reading before a release or a registration is worth a great deal to us.</p></div>
+</div>
+<p style="margin: 20px 0 0; font-size: 16px"><a href="mailto:partnerships@primaris-research.org" style="color: #0A0C12; font-weight: 600"><span style="white-space: nowrap">partnerships@</span><wbr><span style="white-space: nowrap">primaris-research.org</span></a></p>
+</div>
+</section>
+
+</div>
+</div>
+
+<section class="wrap" style="padding-top: 56px; padding-bottom: 72px">
+<div id="updates" class="dark" style="background: #0A0C12; color: #FFFFFF; border-radius: 22px; padding: 40px; display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0">
+<p style="margin: 0 0 10px; font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #F1A429">CONTRIBUTOR UPDATES</p>
+<h2 style="margin: 0; font-size: 28px; letter-spacing: -0.02em; font-weight: 600">Hear when we need you</h2>
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: #C5CBD8">A short note when a study panel opens, a pilot needs tasks or a release needs testers. Only then.</p>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<form action="https://buttondown.com/api/emails/embed-subscribe/primaris-research" method="post" target="_blank" style="display: flex; flex-wrap: wrap; gap: 10px">
+<label for="prg-contrib-email" style="position: absolute; left: -9999px">Email address</label>
+<input id="prg-contrib-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com" style="flex: 1 1 220px; min-width: 0; height: 52px; padding: 0 16px; border: 1px solid #3B4254; border-radius: 10px; font-size: 16px; font-family: inherit; color: #FFFFFF; background: #11151F">
+<input type="hidden" name="embed" value="1"><input type="hidden" name="tag" value="contributors"><input type="hidden" name="utm_source" value="primaris-research.org"><input type="hidden" name="utm_medium" value="website"><input type="hidden" name="utm_campaign" value="prg-contribute">
+<button type="submit" style="height: 52px; padding: 0 24px; border: 0; border-radius: 10px; background: #F1A429; color: #0A0C12; font-size: 16px; font-weight: 600; font-family: inherit; cursor: pointer">Subscribe</button>
+</form>
+<p style="margin: 0; font-size: 12px; line-height: 1.6; color: #9AA3B5">Your address goes to Buttondown, the mailing-list service, and is used only for these emails. Buttondown asks you to confirm it first, and every email has an unsubscribe link.</p>
+</div>
+</div>
+<p style="margin: 22px 4px 0; font-size: 14px; line-height: 1.6; color: #5A6378">We are not asking for or accepting donations through this website. For anything else, write to <a href="mailto:info@primaris-research.org" style="color: #156A97; font-weight: 600"><span style="white-space: nowrap">info@</span><wbr><span style="white-space: nowrap">primaris-research.org</span></a>.</p>
+</section>
+</main>
+
+<footer style="border-top: 1px solid #E4E7EE; background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px 36px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; font-size: 14px; color: #5A6378">
+<a href="/" style="display: flex; align-items: center; gap: 10px; color: #0A0C12; font-weight: 600; text-decoration: none"><svg width="24" height="24" viewBox="7.0 6.5 498.8 499.5" aria-hidden="true"><path fill="#0A0C12" fill-rule="evenodd" d="M290.5 169.8L222.0 169.8L177.5 214.5L178.0 419.8L214.5 419.2L214.8 339.0L290.2 339.0L335.0 294.2L335.0 214.5ZM238.5 206.2L274.2 206.2L298.0 229.8L298.0 278.5L275.0 302.0L214.2 301.2L214.2 230.2ZM325.2 93.2L187.8 92.8L95.5 184.5L95.0 437.5L131.0 473.8L132.2 201.2L203.2 129.8L308.8 129.5L380.0 200.8L379.8 312.8L310.0 382.8L238.2 383.0L238.5 419.8L325.2 419.5L416.8 327.8L416.8 184.5ZM154.8 14.8L15.0 154.2L15.5 358.0L71.5 413.2L71.8 362.8L52.2 343.0L52.2 169.8L170.5 51.8L342.2 52.0L460.0 169.5L460.0 342.8L342.2 460.0L170.2 460.2L156.0 447.0L156.0 497.2L357.5 497.5L497.0 358.2L497.0 153.5L357.5 14.8Z"></path></svg>Primaris Research Group</a>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 8px 22px"><a href="/contribute/" style="color: #3B4254">Contribute</a><a href="https://docs.primaris-research.org/procurator/docs/" style="color: #3B4254">PROCURATOR docs</a><a href="https://github.com/Primaris-Research-Group" style="color: #3B4254">GitHub</a><a href="https://github.com/Primaris-Research-Group/procurator-core/security" style="color: #3B4254">Security</a><a href="mailto:info@primaris-research.org" style="color: #3B4254">info@primaris-research.org</a></nav>
+<span>© 2026 Primaris Research Group</span>
+</div>
+</footer>
+</div>
+</body>
+</html>
