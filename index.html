@@ -233,14 +233,55 @@ a:focus-visible{outline:3px solid #3BB8EE;outline-offset:2px;border-radius:6px}
 </div>
 </article>
 
-<h3 style="margin: 44px 0 6px; font-size: 22px; font-weight: 600">Also in the lab</h3>
-<p style="margin: 0; font-size: 15.5px; color: #5A6378">Earlier stages, described briefly. PROCURATOR-X has its own pages; the others get theirs when they are ready.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 18px; margin-top: 22px">
-<article style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E7EE; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><h4 style="margin: 0; font-size: 18px; font-weight: 600">PROCURATOR-X</h4><span style="font-size: 12.5px; font-weight: 600; color: #1E8FC6; border: 1px solid #1E8FC6; border-radius: 6px; padding: 3px 8px; white-space: nowrap">Preview 1 · 0.3.1</span></div>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4254">The code-builds add-on for PROCURATOR. You approve a build plan once; Claude Code or Codex writes and tests the change on your own machines and finishes with a draft pull request that says what was checked, for you to review. Nothing is merged or deployed by it. Preview 1 is for testers.</p>
-<p style="margin: auto 0 0; padding-top: 6px; font-size: 14.5px; font-weight: 600; display: flex; flex-wrap: wrap; gap: 6px 16px"><a href="https://procurator.primaris-research.org/x/" style="color: #1E8FC6">How it works →</a><a href="https://procurator.primaris-research.org/x/guide/" style="color: #1E8FC6">User guide →</a><a href="https://github.com/Primaris-Research-Group/procurator-x" style="color: #1E8FC6">GitHub →</a><a href="https://github.com/Primaris-Research-Group/procurator-x/releases/latest" style="color: #1E8FC6">Installers →</a></p>
+<article id="procurator-x" style="margin-top: 24px; background: #0A0C12; color: #EDEFF3; border-radius: 22px; padding: 40px; display: flex; flex-wrap: wrap; gap: 36px 48px">
+<div style="flex: 999 1 460px; min-width: 0">
+<div style="display: flex; align-items: center; gap: 14px">
+<img src="assets/procurator-x-mark.svg" alt="" width="52" height="52" style="width: 52px; height: 52px">
+<span style="font-weight: 700; font-size: 22px; letter-spacing: 0.12em">PROCURATOR-<span style="color: #FF4B4B">X</span></span>
+</div>
+<h3 style="margin: 22px 0 12px; font-size: clamp(26px, 3vw, 36px); line-height: 1.15; letter-spacing: -0.02em; font-weight: 600; color: #FFFFFF">Agent-written code, returned as a draft pull request with a verdict.</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #C5CBD8; max-width: 560px">The coding solution built on top of PROCURATOR. You approve a build plan once; Claude Code or Codex writes and tests the change on a machine you own, on your own plan. What comes back is a draft pull request that says what was checked and on which commit. Nothing is merged or deployed by it.</p>
+<dl style="margin: 22px 0 0; display: flex; flex-direction: column; gap: 10px; font-size: 14.5px; line-height: 1.5; max-width: 560px">
+<div style="display: flex; gap: 14px"><dt style="flex: 0 0 130px; font-family: 'Geist Mono', monospace; font-size: 12.5px; color: #3BB8EE; padding-top: 2px">YOUR SERVER</dt><dd style="margin: 0; color: #C5CBD8">The Builds tab, the build store and a small orchestrator, laid over your PROCURATOR install.</dd></div>
+<div style="display: flex; gap: 14px"><dt style="flex: 0 0 130px; font-family: 'Geist Mono', monospace; font-size: 12.5px; color: #3BB8EE; padding-top: 2px">A BUILDER</dt><dd style="margin: 0; color: #C5CBD8">Your Mac, your PC or a separate workbench server, where the code is cloned, changed and tested. No API key is ever put on the workbench server.</dd></div>
+<div style="display: flex; gap: 14px"><dt style="flex: 0 0 130px; font-family: 'Geist Mono', monospace; font-size: 12.5px; color: #3BB8EE; padding-top: 2px">YOUR PLAN</dt><dd style="margin: 0; color: #C5CBD8">Claude Code or Codex on your own subscription, on repositories you allow, through draft pull requests only.</dd></div>
+</dl>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px">
+<span style="font-family: 'Geist Mono', monospace; font-size: 12.5px; color: #3BB8EE; border: 1px solid #2B3245; border-radius: 6px; padding: 5px 9px">Preview 1 · 0.3.1</span>
+<span style="font-family: 'Geist Mono', monospace; font-size: 12.5px; color: #C5CBD8; border: 1px solid #2B3245; border-radius: 6px; padding: 5px 9px">Apache-2.0</span>
+<span style="font-family: 'Geist Mono', monospace; font-size: 12.5px; color: #C5CBD8; border: 1px solid #2B3245; border-radius: 6px; padding: 5px 9px">Built on PROCURATOR</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px">
+<a href="https://procurator.primaris-research.org/x/" style="background: #F1A429; color: #1A1203; text-decoration: none; padding: 14px 22px; border-radius: 10px; font-weight: 700; font-size: 16px">How it works</a>
+<a href="https://procurator.primaris-research.org/x/guide/" style="color: #FFFFFF; text-decoration: none; padding: 13px 21px; border-radius: 10px; font-weight: 600; font-size: 16px; border: 1px solid #3B4254">Read the user guide</a>
+<a href="https://github.com/Primaris-Research-Group/procurator-x" style="color: #FFFFFF; text-decoration: none; padding: 13px 21px; border-radius: 10px; font-weight: 600; font-size: 16px; border: 1px solid #3B4254">View on GitHub</a>
+<a href="https://github.com/Primaris-Research-Group/procurator-x/releases/latest" style="color: #FFFFFF; text-decoration: none; padding: 13px 21px; border-radius: 10px; font-weight: 600; font-size: 16px; border: 1px solid #3B4254">Installers</a>
+</div>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; background: #10131C; border: 1px solid #1F2534; border-radius: 16px; padding: 22px 24px">
+<p style="margin: 0 0 14px; font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #9AA3B5">WHAT IS IN PREVIEW 1</p>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column">
+<li style="display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid #1F2534; font-size: 15px"><span>Builds on your Mac, your PC or a workbench box</span><span style="flex: none; color: #3BB8EE; font-weight: 600; font-size: 13px">On</span></li>
+<li style="display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid #1F2534; font-size: 15px"><span>Master runs toward end goals</span><span style="flex: none; color: #3BB8EE; font-weight: 600; font-size: 13px">On</span></li>
+<li style="display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid #1F2534; font-size: 15px"><span>Project review page on the Builds tab</span><span style="flex: none; color: #3BB8EE; font-weight: 600; font-size: 13px">On</span></li>
+<li style="display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid #1F2534; font-size: 15px"><span>The lab (X-LAB): a second opinion from a disposable lab</span><span style="flex: none; color: #7C869B; font-weight: 600; font-size: 13px">Off</span></li>
+<li style="display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; font-size: 15px"><span>Parallel builders and multi-repository delivery</span><span style="flex: none; color: #7C869B; font-weight: 600; font-size: 13px">Off</span></li>
+</ul>
+<a href="https://procurator.primaris-research.org/x/#preview" style="display: inline-block; margin-top: 14px; color: #3BB8EE; font-size: 14.5px; font-weight: 600">What is on, and what ships switched off →</a>
+<p style="margin: 26px 0 8px; font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #F1A429">HOW A RESULT REACHES YOU</p>
+<ul style="list-style: none; margin: 0; padding: 0">
+<li style="padding: 9px 0; border-bottom: 1px solid #1F2534; font-size: 14.5px; line-height: 1.5; color: #C5CBD8"><b style="color: #FFFFFF; font-weight: 600">One approval.</b> It is bound to the exact build plan. A changed plan needs a new one.</li>
+<li style="padding: 9px 0; border-bottom: 1px solid #1F2534; font-size: 14.5px; line-height: 1.5; color: #C5CBD8"><b style="color: #FFFFFF; font-weight: 600">Three gates.</b> Acceptance scripts, the repository&#39;s tests and a second agent&#39;s review, before the pull request opens.</li>
+<li style="padding: 9px 0; border-bottom: 1px solid #1F2534; font-size: 14.5px; line-height: 1.5; color: #C5CBD8"><b style="color: #FFFFFF; font-weight: 600">A verdict that names one commit.</b> Verified, NOT verified with every reason, or STALE if the branch has moved.</li>
+</ul>
+<a href="https://procurator.primaris-research.org/x/#verdicts" style="display: inline-block; margin-top: 14px; color: #3BB8EE; font-size: 14.5px; font-weight: 600">What each verdict means →</a>
+<p style="margin: 8px 0 0; font-size: 13px; line-height: 1.5; color: #7C869B">Preview 1 is for testers. Its live runs on tester machines are not recorded yet, so it carries no proof levels here.</p>
+</div>
 </article>
+
+<h3 style="margin: 44px 0 6px; font-size: 22px; font-weight: 600">Also in the lab</h3>
+<p style="margin: 0; font-size: 15.5px; color: #5A6378">Earlier stages, described briefly. Each gets its own page when it is ready.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; margin-top: 22px">
 <article style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E7EE; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px">
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><h4 style="margin: 0; font-size: 18px; font-weight: 600">PROCURATOR-M</h4><span style="font-size: 12.5px; font-weight: 600; color: #3B4254; background: #EEF0F4; border-radius: 6px; padding: 4px 8px">In design</span></div>
 <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #3B4254">Paperwork for clinicians, starting with credentialing and license renewals.</p>
